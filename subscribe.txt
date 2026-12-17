@@ -1,22 +1,11 @@
-# OVPN_FRIENDLY_PROFILE_NAME=VPNCLIENTPRO3 | OpenVPN Multi-Server
+# OVPN_FRIENDLY_PROFILE_NAME=@vpnclientpro3🇧🇾
 client
 dev tun
 proto udp
 
-# VPNCLIENTPRO3 - OpenVPN multi-endpoint profile
-remote-random
-remote 97-1-mn.cg-dialup.net 8443 udp-client
-remote 97-1-mm.cg-dialup.net 8443 udp-client
-remote 97-1-bn.cg-dialup.net 8443 udp-client
-remote 97-1-al.cg-dialup.net 8443 udp-client
-remote 97-1-ad.cg-dialup.net 8443 udp-client
-remote 97-1-ir.cg-dialup.net 8443 udp-client
-remote 97-1-md.cg-dialup.net 8443 udp-client
-remote 97-1-ro.cg-dialup.net 8443 udp-client
-remote 97-1-pk.cg-dialup.net 8443 udp-client
-remote 97-1-kh.cg-dialup.net 8443 udp-client
-
 # Multi-endpoint (Load Balancing)
+
+remote 97-1-mn.cg-dialup.net 8443 udp-client
 
 client-cert-not-required
 remote-cert-tls server
@@ -172,4 +161,3 @@ uEivukKrDL
 
 
 # OVPN_FRIENDLY_PROFILE_NAME= @vpnclientpro3🇮🇷🇫🇮🇺🇲🇦🇱🇷🇸🇦🇷🇦🇲🇲🇲🇲🇩🇮🇹🇧🇻🇩🇰🇦🇿
-
